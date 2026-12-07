@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b09">
+  <meta name="description" content="GeForce Cloud - lightweight cloud gaming launcher">
+  <title>GeForce Cloud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="GeForce Cloud home">
+      <span class="brand-mark">G</span><span>GEFORCE <b>CLOUD</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#library" data-i18n="navGames">الألعاب</a>
+      <a href="#settings" data-i18n="navSettings">الإعدادات</a>
+      <a href="#about" data-i18n="navAbout">حول الموقع</a>
+    </nav>
+    <div class="top-actions">
+      <span class="status"><i></i><span data-i18n="ready">جاهز</span></span>
+      <button class="language-btn" id="languageBtn" type="button">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">منصة الألعاب السحابية</span></div>
+        <h1 data-i18n-html="heroTitle">ألعابك المفضلة.<br><em>بدون انتظار.</em></h1>
+        <p class="hero-description" data-i18n="heroDesc">ادخل إلى مكتبة ألعابك السحابية من واجهة خفيفة وسريعة، مصممة لتعمل بسلاسة على الهاتف والكمبيوتر.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="launchBtn" type="button"><span>▶</span><span data-i18n="launch">افتح GeForce NOW</span></button>
+          <a class="secondary-btn" href="#library" data-i18n="explore">استكشف الواجهة <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span><span data-i18n="heroNote">سيتم فتح خدمة NVIDIA الرسمية في نافذة جديدة</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Gaming visual">
+        <div class="visual-grid"></div>
+        <div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div>
+        <div class="visual-core"><div class="core-symbol">G</div><span>GEFORCE<br><b>NOW</b></span></div>
+        <div class="float-card card-top"><span class="mini-icon">◈</span><div><b>LOW LATENCY</b><small data-i18n="responsive">تجربة سريعة الاستجابة</small></div></div>
+        <div class="float-card card-bottom"><span class="mini-icon">▰</span><div><b>CLOUD POWER</b><small data-i18n="cloudPlay">العب عبر السحابة</small></div></div>
+        <div class="visual-caption">PLAY WITHOUT LIMITS<span>● LIVE</span></div>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Highlights">
+      <div><span class="stat-icon">⌁</span><div><b data-i18n="stat1Title">خفيف وسريع</b><small data-i18n="stat1Desc">بدون مكتبات ثقيلة</small></div></div>
+      <div><span class="stat-icon">▣</span><div><b data-i18n="stat2Title">متعدد الأجهزة</b><small data-i18n="stat2Desc">هاتف، جهاز لوحي، كمبيوتر</small></div></div>
+      <div><span class="stat-icon">◉</span><div><b data-i18n="stat3Title">إعدادات محفوظة</b><small data-i18n="stat3Desc">تبقى على جهازك</small></div></div>
+    </section>
+
+    <section class="section" id="library">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="libraryEyebrow">ابدأ اللعب</span></div><h2 data-i18n="libraryTitle">مركز الألعاب</h2></div>
+        <div class="library-tools">
+          <label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="ابحث عن لعبة..." data-i18n-placeholder="searchPlaceholder"></label>
+          <select id="genreFilter" aria-label="Filter games">
+            <option value="all" data-i18n="allGenres">كل التصنيفات</option>
+            <option value="action" data-i18n="action">أكشن</option>
+            <option value="adventure" data-i18n="adventure">مغامرات</option>
+            <option value="sports" data-i18n="sports">رياضة</option>
+            <option value="racing" data-i18n="racing">سباقات</option>
+          </select>
+        </div>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-name="Fortnite" data-genre="action"><div class="game-art art-fortnite"><span class="art-label">BATTLE ROYALE</span><strong>FORTNITE</strong><i>✦</i></div><div class="game-info"><div><h3>Fortnite</h3><p data-i18n="genreAction">أكشن</p></div><button class="game-launch" type="button" data-launch aria-label="Open GeForce NOW">↗</button></div></article>
+        <article class="game-card" data-name="Cyberpunk 2077" data-genre="adventure"><div class="game-art art-cyber"><span class="art-label">NIGHT CITY</span><strong>CYBER<br>PUNK</strong><i>2077</i></div><div class="game-info"><div><h3>Cyberpunk 2077</h3><p data-i18n="genreAdventure">مغامرات</p></div><button class="game-launch" type="button" data-launch aria-label="Open GeForce NOW">↗</button></div></article>
+        <article class="game-card" data-name="Apex Legends" data-genre="action"><div class="game-art art-apex"><span class="art-label">BECOME LEGEND</span><strong>APEX</strong><i>LEGENDS</i></div><div class="game-info"><div><h3>Apex Legends</h3><p data-i18n="genreAction">أكشن</p></div><button class="game-launch" type="button" data-launch aria-label="Open GeForce NOW">↗</button></div></article>
+        <article class="game-card" data-name="Rocket League" data-genre="sports"><div class="game-art art-rocket"><span class="art-label">SOCCER • CARS</span><strong>ROCKET</strong><i>LEAGUE</i></div><div class="game-info"><div><h3>Rocket League</h3><p data-i18n="genreSports">رياضة</p></div><button class="game-launch" type="button" data-launch aria-label="Open GeForce NOW">↗</button></div></article>
+        <article class="game-card" data-name="Genshin Impact" data-genre="adventure"><div class="game-art art-genshin"><span class="art-label">T E Y V A T</span><strong>GENSHIN</strong><i>IMPACT</i></div><div class="game-info"><div><h3>Genshin Impact</h3><p data-i18n="genreAdventure">مغامرات</p></div><button class="game-launch" type="button" data-launch aria-label="Open GeForce NOW">↗</button></div></article>
+        <article class="game-card" data-name="Forza Horizon 5" data-genre="racing"><div class="game-art art-forza"><span class="art-label">MEXICO • OPEN WORLD</span><strong>FORZA</strong><i>HORIZON 5</i></div><div class="game-info"><div><h3>Forza Horizon 5</h3><p data-i18n="genreRacing">سباقات</p></div><button class="game-launch" type="button" data-launch aria-label="Open GeForce NOW">↗</button></div></article>
+      </div>
+      <p class="empty-state hidden" id="emptyState" data-i18n="noGames">لا توجد نتائج مطابقة.</p>
+      <p class="library-disclaimer" data-i18n="libraryDisclaimer">هذه بطاقات استكشافية فقط؛ توفر كل لعبة يعتمد على بلدك واشتراكك ومكتبة GeForce NOW الرسمية.</p>
+    </section>
+
+    <section class="section settings-section" id="settings">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="controlEyebrow">تحكم بتجربتك</span></div><h2 data-i18n="settingsTitle">إعدادات سريعة</h2></div>
+        <span class="saved-indicator" id="savedIndicator"><i></i><span data-i18n="saved">محفوظ محليًا</span></span>
+      </div>
+      <div class="settings-layout">
+        <div class="settings-panel">
+          <div class="setting-row"><div><b data-i18n="qualityTitle">جودة العرض المفضلة</b><small data-i18n="qualityDesc">اختيارك يُحفظ كتفضيل فقط</small></div><select id="quality"><option value="480p">480p</option><option value="720p" selected>720p</option><option value="1080p">1080p</option></select></div>
+          <div class="setting-row"><div><b data-i18n="fpsTitle">معدل الإطارات المفضل</b><small data-i18n="fpsDesc">يعتمد الفعلي على الخطة والجهاز</small></div><select id="fps"><option value="30">30 FPS</option><option value="60" selected>60 FPS</option></select></div>
+          <div class="setting-row"><div><b data-i18n="serverTitle">منطقة الخادم</b><small data-i18n="serverDesc">اتركها تلقائيًا إن لم تكن متأكدًا</small></div><select id="server"><option value="auto" data-i18n="auto">تلقائي</option><option value="eu">أوروبا</option><option value="na">أمريكا الشمالية</option></select></div>
+          <div class="setting-row"><div><b data-i18n="dataTitle">توفير البيانات</b><small data-i18n="dataDesc">تذكير لا يغيّر بث NVIDIA</small></div><label class="switch"><input id="dataSaver" type="checkbox"><span></span></label></div>
+          <button class="save-btn" id="saveSettings" type="button" data-i18n="saveSettings">حفظ التفضيلات</button>
+        </div>
+        <aside class="tip-panel"><div class="tip-symbol">✧</div><h3 data-i18n="tipTitle">نصيحة لأفضل تجربة</h3><p data-i18n="tipDesc">استخدم شبكة Wi-Fi مستقرة أو اتصالًا سلكيًا، وأغلق التطبيقات التي تستهلك الإنترنت في الخلفية.</p><div class="tip-divider"></div><p class="tip-small" data-i18n="tipNote">ملاحظة: هذه الواجهة لا تستطيع قياس البنق أو تغيير إعدادات البث داخل حساب NVIDIA.</p></aside>
+      </div>
+    </section>
+
+    <section class="cta-banner" id="about">
+      <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="readyEyebrow">جاهز للانطلاق؟</span></div><h2 data-i18n="ctaTitle">عالم الألعاب على بُعد نقرة.</h2><p data-i18n="ctaDesc">سجّل الدخول واستمتع بالألعاب المدعومة عبر منصة NVIDIA الرسمية.</p></div>
+      <button class="primary-btn" id="ctaLaunch" type="button"><span data-i18n="goNow">انتقل إلى GeForce NOW</span> ↗</button>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>GEFORCE <b>CLOUD</b></span></a><p data-i18n="footerText">واجهة مستقلة غير رسمية. جميع العلامات التجارية مملوكة لأصحابها.</p><a href="https://www.nvidia.com/geforce-now/" target="_blank" rel="noopener noreferrer">NVIDIA GeForce NOW ↗</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
